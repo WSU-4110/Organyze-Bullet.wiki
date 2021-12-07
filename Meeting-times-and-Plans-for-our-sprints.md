@@ -18,7 +18,9 @@ Nicholas: worked on SRS
 
 Discussion:
 -	Mapped out the details of stake holders and non-functional features
+
 o	Team met via zoom
+
 o	Whimsical web application was used to collaborate online
 
 
