@@ -67,18 +67,8 @@ Discussion:
 o	Team met in WSU building.
 o	Exchange information on topics that had confusion on.
 
-
 Next Steps: Finish Discord bot by the end of week. Next meeting 7th Sunday.
 
-
-
-
-
-
-
-
-
-scrum meeting minutes through your sprint 1, sprint 2, sprint 3 --- in your repository wiki section
 
 ## ! Scrum Meetings:
 
