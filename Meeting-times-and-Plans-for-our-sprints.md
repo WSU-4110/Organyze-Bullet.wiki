@@ -1,11 +1,12 @@
-CSC 4110
-12/7/2021
-Team #3: OrganyzeBullet Project Documentation
+# CSC 4110
+# 12/7/2021
+# Team #3: OrganyzeBullet Project Documentation
 Description: ! – Needed Information / Square bullet are reminders
 
 sprint plans for your sprint 1, sprint 2, sprint 3 --- in your repository wiki section
 ! Sprint Planning:
-October 1, 2021
+
+# October 1, 2021
 
 Attendance: Owace, James, Jordan, Ibrahim, Nicholas
 
@@ -27,7 +28,7 @@ o	Whimsical web application was used to collaborate online
 Next Steps: Assignment 2 will be submitted tonight, oct 1. Next meeting in class, Oct 7. Review assignment 3.
 
 
-Meeting: October 7, 2021
+# Meeting: October 7, 2021
 
 Attendance: Owace, James, Jordan, Ibrahim, Nicholas
 
@@ -50,8 +51,7 @@ Next Steps: Download proper software to start the action items. Meet again the f
 
 
 
-
-Meeting: November 4, 2021
+# Meeting: November 4, 2021
 
 Attendance: Owace, James, Jordan, Ibrahim, Nicholas(sick/unable to attend)
 
@@ -79,6 +79,7 @@ Next Steps: Finish Discord bot by the end of week. Next meeting 7th Sunday.
 
 
 scrum meeting minutes through your sprint 1, sprint 2, sprint 3 --- in your repository wiki section
+
 ! Scrum Meetings:
 General Meeting 7 Oct 2021,  7:30-9 PM 210 STEM
 
