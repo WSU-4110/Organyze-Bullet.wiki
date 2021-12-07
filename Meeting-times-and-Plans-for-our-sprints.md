@@ -79,13 +79,21 @@ Next Steps: Finish Discord bot by the end of week. Next meeting 7th Sunday.
 scrum meeting minutes through your sprint 1, sprint 2, sprint 3 --- in your repository wiki section
 ! Scrum Meetings:
 General Meeting 7 Oct 2021,  7:30-9 PM 210 STEM
+
 General Meeting 14 Oct 2021, 7:30-9pm 210 STEM
+
 General Meeting 21 Oct 2021, 7:30-9pm 210 STEM
+
 General Meeting 28 Oct 2021, 7:30-9 pm 210 STEM
+
 General Meeting 4 Nov 2021, 7:30-9 pm 320 STEM (note the location change)
+
 General Meeting 11 Nov 2021, 7:30-9 pm 720 STEM
+
 General Meeting 18 Nov 2021, 7:30-9 pm 720 STEM
+
 No meeting 25 Nov due to holiday
+
 General Meeting 2 Dec 2021, 7:30-9 pm Remote meeting
 
 
