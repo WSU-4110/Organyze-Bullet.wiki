@@ -5,5 +5,5 @@
 | Title  | Status |
 | ------------- | ------------- |
 | [1st Heroku Stable Version](https://github.com/WSU-4110/Organyze-Bullet/pull/25)   | Checked  |
-| Content Cell  | Content Cell  |
+| [Updated Dependencies](https://github.com/WSU-4110/Organyze-Bullet/pull/30)  | Checked  |
 
