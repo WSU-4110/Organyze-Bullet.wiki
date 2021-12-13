@@ -4,7 +4,7 @@
 > **PATCH**: When attempting to login it will send an email verification for insurance.
 * _Heroku unable to be deployed_ - Heroku would give a white page of "Not Found". 
 > **PATCH**: James added back the bin/main.dart file that was deleted by another teammate. 
-* _Account login returning NULL_ - When trying to login it would not send back debugging messages and will not login.
+* _Account login returning NULL_ - When trying to login it would not send back debugging messages and will not login the user.
 > **PATCH**: Debugged by Ibrahim and Jordan that the try and catch block was being used incorrectly.
 
 | Link of Bug Fix and Title of Issue     | Status |
