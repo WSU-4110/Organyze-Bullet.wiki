@@ -6,6 +6,8 @@
 > **PATCH**: James added back the bin/main.dart file that was deleted by another teammate. 
 * _Account login returning NULL_ - When trying to login it would not send back debugging messages and will not login the user.
 > **PATCH**: Debugged by Ibrahim and Jordan that the try and catch block was being used incorrectly.
+*_Not able to tag multiple users_ -discord bot function would only read the first member entered and ignore the rest
+>**PATCH**: Debugged by Owace and new function was added to include all members in the function call
 
 | Link of Bug Fix and Title of Issue     | Status |
 | ------------- | ------------- | 
