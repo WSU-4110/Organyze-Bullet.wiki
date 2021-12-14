@@ -21,3 +21,4 @@
 | [Not able to tag multiple users](https://github.com/WSU-4110/Organyze-Bullet/issues/41) | Fixed/Closed |
 | [Adding Discord users to entries is broken](https://github.com/WSU-4110/Organyze-Bullet/issues/42) | Fixed/Closed |
 | [No entries being listed in the view-entries page](https://github.com/WSU-4110/Organyze-Bullet/issues/43) | Fixed/Closed |
+| [calculate time difference was not functional](https://github.com/WSU-4110/Organyze-Bullet/issues/44) | Fixed/Closed |
