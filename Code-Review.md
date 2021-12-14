@@ -10,7 +10,7 @@
 | [1st Heroku Stable Version](https://github.com/WSU-4110/Organyze-Bullet/pull/25)   | Checked by James  |
 | [Updated Dependencies](https://github.com/WSU-4110/Organyze-Bullet/pull/30)  | Checked by James |
 | [Beginning of Organyze Bullet](https://github.com/WSU-4110/Organyze-Bullet/commit/7519b8d3fef1c00f2437e78ca1ab132ca399b16e) | Checked by all members |
-| [notification.py](https://github.com/WSU-4110/Organyze-Bullet/blob/main/discord/notification.py) | Checked owace |
+| [notification.py](https://github.com/WSU-4110/Organyze-Bullet/blob/main/discord/notification.py) | Checked by owace |
 
 
 
