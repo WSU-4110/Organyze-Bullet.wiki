@@ -12,3 +12,4 @@
 | [Email Verification Not Sending](https://github.com/WSU-4110/Organyze-Bullet/issues/39)  | Fixed/Closed  |
 | [Heroku unable to be deployed](https://github.com/WSU-4110/Organyze-Bullet/issues/38)  | Fixed/Closed  |
 | [Account login returning NULL](https://github.com/WSU-4110/Organyze-Bullet/issues/40) | Fixed/Closed |
+| [Not able to tag multiple users](https://github.com/WSU-4110/Organyze-Bullet/issues/41) | Fixed/Closed |
