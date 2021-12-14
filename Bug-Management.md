@@ -8,6 +8,8 @@
 > **PATCH**: Debugged by Ibrahim and Jordan that the try and catch block was being used incorrectly.
 * _Not able to tag multiple users_ - Discord bot function would only read the first member entered and ignore the rest
 > **PATCH**: Debugged by Owace and new function was added to include all members in the function call
+* _Adding Discord users to entries is broken_ - Discord bot function would fail to catch all members when the assigned flag was called
+> **PATCH**: Bug was realized by James, fixed using a lambda function
 
 | Link of Bug Fix and Title of Issue     | Status |
 | ------------- | ------------- | 
@@ -15,3 +17,4 @@
 | [Heroku unable to be deployed](https://github.com/WSU-4110/Organyze-Bullet/issues/38)  | Fixed/Closed  |
 | [Account login returning NULL](https://github.com/WSU-4110/Organyze-Bullet/issues/40) | Fixed/Closed |
 | [Not able to tag multiple users](https://github.com/WSU-4110/Organyze-Bullet/issues/41) | Fixed/Closed |
+| [Adding Discord users to entries is broken](https://github.com/WSU-4110/Organyze-Bullet/issues/42) | Fixed/Closed |
