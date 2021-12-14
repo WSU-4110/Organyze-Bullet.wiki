@@ -10,6 +10,8 @@
 > **PATCH**: Debugged by Owace and new function was added to include all members in the function call
 * _Adding Discord users to entries is broken_ - Discord bot function would fail to catch all members when the assigned flag was called
 > **PATCH**: Bug was realized by James, fixed using a lambda function
+* _No entries being listed in the view-entries page_ - The publisher implementation wasn't returning a valid snapshot for Streambuilder to use Lists
+> **PATCH**: Bug was fixed by Ibrahim and Nicholas, The publisher was not used and now uses Map and json to list data
 
 | Link of Bug Fix and Title of Issue     | Status |
 | ------------- | ------------- | 
@@ -18,3 +20,4 @@
 | [Account login returning NULL](https://github.com/WSU-4110/Organyze-Bullet/issues/40) | Fixed/Closed |
 | [Not able to tag multiple users](https://github.com/WSU-4110/Organyze-Bullet/issues/41) | Fixed/Closed |
 | [Adding Discord users to entries is broken](https://github.com/WSU-4110/Organyze-Bullet/issues/42) | Fixed/Closed |
+| [No entries being listed in the view-entries page](https://github.com/WSU-4110/Organyze-Bullet/issues/43) | Fixed/Closed |
